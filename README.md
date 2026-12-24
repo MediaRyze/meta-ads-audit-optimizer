@@ -16,6 +16,10 @@ This plugin is independent of Meta, Facebook and Instagram. They do not make, sp
 
 Copy rewrite and the test planner need no account access: a product page or a few facts are enough.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Check my Meta ads account and tell me what to fix first."
