@@ -1,0 +1,27 @@
+{
+  "name": "meta-ads-audit-optimizer",
+  "displayName": "Meta Ads Audit & Optimizer - GetRyze",
+  "version": "1.0.0",
+  "description": "Meta Ads audit and analysis for Facebook and Instagram campaigns. Reviews Meta Ads tracking, budgets, ad sets and creatives, and shows which Meta Ads bring results and at which step people leave. Prepares a ranked Meta Ads fix list, budget suggestions, ad copy drafts and a test plan. Works with Meta Ads data from an MCP connector that you choose, or with Meta Ads reports you export. Changing a budget or creating a paused ad needs your approval.",
+  "author": {
+    "name": "MediaRyze",
+    "url": "https://github.com/MediaRyze"
+  },
+  "homepage": "https://github.com/MediaRyze/meta-ads-audit-optimizer",
+  "repository": "https://github.com/MediaRyze/meta-ads-audit-optimizer",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/meta-ads-audit-optimizer/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/meta-ads-audit-optimizer/issues",
+  "documentationUrl": "https://github.com/MediaRyze/meta-ads-audit-optimizer#readme",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "ad-account-audit",
+    "budget-allocation",
+    "ad-creative",
+    "ad-copy"
+  ],
+  "skills": "./skills"
+}
